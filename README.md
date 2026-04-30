@@ -123,6 +123,17 @@ Check out our issues page to get started, or feel free to open a new issue if yo
 
 WinBoat is licensed under the [MIT](https://github.com/TibixDev/winboat/blob/main/LICENSE) license
 
+## 🛠️ Industrial Mining Reports (工业化采矿报告)
+
+This repository has been deep-mined by **Hermes Agent** using an autonomous 6-stage industrial workflow. 
+
+Detailed technical insights and architecture analysis can be found in the following reports:
+
+- **[Architecture Deep Dive](docs/mining-reports/architecture_deep_dive.md)**: A comprehensive analysis of Electron, Bun, and Guest Server synergy.
+- **[API & Environment Config](docs/mining-reports/api_and_env_config.md)**: Technical specification of the Guest Server API and container orchestration parameters.
+
+*These reports were generated using the [Autonomous Mining Toolkit](https://github.com/joe12801/autonomous-mining-toolkit).*
+
 ## Inspiration / Alternatives
 
 These past few years some cool projects have surfaced with similar concepts, some of which we've also taken inspirations from.\
