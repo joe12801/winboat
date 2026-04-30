@@ -131,6 +131,7 @@ Detailed technical insights and architecture analysis can be found in the follow
 
 - **[Architecture Deep Dive](docs/mining-reports/architecture_deep_dive.md)**: A comprehensive analysis of Electron, Bun, and Guest Server synergy.
 - **[API & Environment Config](docs/mining-reports/api_and_env_config.md)**: Technical specification of the Guest Server API and container orchestration parameters.
+- **🎙️ [Chinese Audio Briefing](docs/mining-reports/media/winboat_chinese_briefing.mp3)**: A 10-minute AI-generated podcast deep dive (mp3).
 
 *These reports were generated using the [Autonomous Mining Toolkit](https://github.com/joe12801/autonomous-mining-toolkit).*
 
